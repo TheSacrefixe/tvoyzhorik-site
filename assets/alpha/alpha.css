@@ -1,0 +1,19 @@
+/* alpha-2712: блок «Альфа» на головній і листі очікування, кнопка Telegram, місце для ціни */
+.alf{position:relative;z-index:1;width:100%;max-width:1320px;margin:0 auto;padding:clamp(56px,9vh,110px) var(--pad);color:var(--ink);scroll-margin-top:90px}
+.alf [hidden],.alf-tg[hidden]{display:none!important}
+.alf .alf-eb{display:block;font-size:14px;font-weight:600;color:var(--ink-2)}
+.alf h2{font:300 clamp(30px,4.4vw,60px)/1.1 var(--disp);letter-spacing:-.015em;margin:12px 0 0;overflow-wrap:break-word}
+.alf .alf-lead{margin:18px 0 0;max-width:680px;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2)}
+.alf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
+.alf-c{background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.7);border-radius:22px;padding:24px}
+.alf-c h3{font:600 18px/1.3 var(--text);margin:0}
+.alf-c ul{margin:14px 0 0;padding:0 0 0 1.1em;list-style:disc}
+.alf-c li{margin:0 0 .65em;font-size:16px;line-height:1.5}
+.alf-c li:last-child{margin-bottom:0}
+.alf-price{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.alf-price p{margin:.4em 0 0;font-size:17px}
+.alf-act{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:flex-start;margin-top:30px}
+.alf-tg{margin:0}
+.alf-tg small{display:block;margin-top:8px;font-size:14px;color:var(--ink-2)}
+.alf-wait{max-width:calc(1080px + 2*var(--pad));padding-top:clamp(24px,5vh,56px)}
+@media (max-width:900px){.alf-grid{grid-template-columns:1fr;gap:14px}.alf-c{padding:20px}}
